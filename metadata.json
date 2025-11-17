@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Text-to-Speech",
+  "description": "A modern text-to-speech web application that uses the Gemini API to convert text into lifelike audio. Features a sleek dark UI, multiple voice options, and smooth gradient accents.",
+  "requestFramePermissions": []
+}
